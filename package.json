@@ -3,6 +3,6 @@
   "version": "1.0.1",
   "dependencies": {
     "aws-sdk": "^2.1354.0",
-    "shortid": "^2.2.14"
+    "shortid": "^2.2.17"
   }
 }
